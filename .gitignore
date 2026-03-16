@@ -1,0 +1,20 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+
+# Node
+node_modules/
+.next/
+
+# Env
+.env
+.env.*
+
+# Logs
+*.log
